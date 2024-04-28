@@ -1,1 +1,11 @@
-.
+
+- Ezequiel Giampaoli
+- Maria Laura Peralta
+- Valentin Alterio
+- Joaquin Bonvechi
+- Rodrigo Leiva
+- Paula Cabrera
+- Brian Galarza
+- David Spuler
+- Roberto Carlos Osores
+- Belen Riquelme
