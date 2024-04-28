@@ -1,1 +1,1 @@
-.
+- Domingo 21 de Abril: Nos reunimos en llamada para explicar el proyecto y definir como seguir adelante.
