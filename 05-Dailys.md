@@ -12,3 +12,25 @@ Durante la reunión se abordaron los siguientes temas:
 > Compartimos nuestras experiencias de trabajo del semestre pasado y adoptamos aquellas que nos parecieron mas productivas. Resolvimos tratar de aumentar la frecuencia de las reuniones para lograr un trabajo mejor coordinado así como mantener una comunicación fluida para poder afrontar las posibles dificultades como grupo.
 
 **4. Elección de Scrum Master.**
+
+
+- 21 de abril:
+
+Se realizó una reunión a través de [Google Meet](https://meet.google.com/) con el fin de organizar la próxima semana y designar puntos importantes como:
+
+**1. Organización del Sprint 0**
+
+**2. Documentación: IEEE 830** 
+> Decidimos adjuntar en la Wiki del Repo, el link de Google Drive del archivo, para ir realizando las modificaciones correspondientes y que sea más ágil su edición.
+
+**3. Historias de Usuario**
+> Comenzamos a pensar las US más básicas para luego ir agregando más especificas, ya que todavía no contamos con todos los requerimientos que debe tener la app. 
+
+**4. Diseño, mockup de la app**
+
+**5. Diagramas**
+> Actualizamos y mejoramos los diagramas del año anterior.
+
+**6. Discord**
+> Por último, ya que todos nos encontramos aprendiendo sobre Android Studio, decidimos crear un canal de Discord para organizar y compartir el material de estudio (videos, links, pdf, etc) desde allí. Ya que en el grupo de Whatsapp hablamos diversos temas relacionados al Sprint y pueden perderse facilmente.  
+
