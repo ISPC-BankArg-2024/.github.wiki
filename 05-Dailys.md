@@ -34,3 +34,17 @@ Se realizó una reunión a través de [Google Meet](https://meet.google.com/) co
 **6. Discord**
 > Por último, ya que todos nos encontramos aprendiendo sobre Android Studio, decidimos crear un canal de Discord para organizar y compartir el material de estudio (videos, links, pdf, etc) desde allí. Ya que en el grupo de Whatsapp hablamos diversos temas relacionados al Sprint y pueden perderse facilmente.  
 
+-28 de abril:
+
+En la reunión llevada a cabo en el día de la fecha a través de google meets se realizo la ultimación de detalles relacionados al sprint 0 tales como:
+
+**Definición de las historias de usuario**
+>Durante la semana se van a ir asignando a cada uno de los integrantes.
+
+**Actualización de la documentación IEEE830**
+
+-5 de mayo:
+Se realizó una reunión a través de Google Meet con el fin de organizar la próxima semana y designar puntos importantes como:
+
+* **1. Organización de las tareas propuestas del Sprint 1:**
+> Dados los requerimientos del actual Sprint hicimos una revisión de los mismos para establecer una separación de tareas. Cada integrante del grupo eligió el área donde más cómodo se siente para trabajar y así poder cumplir con lo propuesto.
